@@ -1,0 +1,68 @@
+body { 
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    font-family: Poppins;
+        background-image:url('https://i.mydramalist.com/ee76W_4f.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+.kotak-profil {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.foto-bulat {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+}
+.tulisan-nama p  {
+    margin: 2px 0 0 0;
+    color: lightgray;
+}
+h1: hover {
+    color: gold;
+}
+.info {
+    display: flex;
+    margin-bottom: 8px;    
+}
+.label {
+    width: 100px;
+}
+.foto img {
+    height: 120px;
+    width: 120px;
+}
+.penutup p {
+    margin: 10px 0;
+}
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: black;
+    justify-content: center;
+    align-items: center;
+    z-index:999;
+}
+#gambar-besar {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+
+
+
+
+
+
+
+
+

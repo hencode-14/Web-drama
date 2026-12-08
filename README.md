@@ -1,0 +1,1 @@
+Proyek ini dibuat karena ketertarikan akan seorang programer yang muncul di sebuah drama china. Ingin memiliki kemampuan yang sama, mencari bagaimana caranya lalu bertemu lah dengan bahasa HTML, CSS, dan JavaScript.
